@@ -12,13 +12,21 @@ I am dedicated to continuous learning and professional growth. I love exploring 
 - 🚀 **Goal:** Becoming an Application Security Engineer.
 
 ---
-## 🎓 Education
+## 🎓 Education & Professional Development
 
 **Master’s Degree in E-Commerce**
-
 - Faculty of Commodity Science and Commercial Activity
 - Poltava University of Economics and Trade (PUET)
 - Poltava, Ukraine
+
+**Cybersecurity & Application Security — In Progress**
+- Application Security (AppSec)
+- API Security
+- Penetration Testing
+- Software Testing
+- Programming & Automation
+
+---
 
 ---
 ## 🚀 Entrepreneurship & Achievements:
